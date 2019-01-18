@@ -1,6 +1,6 @@
 ## Table of Contents
 - [User](https://github.com/xHergz/TheMakeupApp/wiki/API-Documentation#user)
-- [Documentation Template] (https://github.com/xHergz/TheMakeupApp/wiki/API-Documentation#documentation-template)
+- [Documentation Template](https://github.com/xHergz/TheMakeupApp/wiki/API-Documentation#documentation-template)
 ## User
 ##### URL:
 ```api.<url>/user```
