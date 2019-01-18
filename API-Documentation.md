@@ -1,7 +1,7 @@
 ## Table of Contents
 1. [Documentation Template](https://github.com/xHergz/TheMakeupApp/wiki/API-Documentation#documentation-template)
 2. API Endpoints
-  - [User](https://github.com/xHergz/TheMakeupApp/wiki/API-Documentation#user)
+    - [User](https://github.com/xHergz/TheMakeupApp/wiki/API-Documentation#user)
 
 ## User
 ##### URL:
