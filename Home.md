@@ -12,8 +12,8 @@ The client will find an artist that fits their criteria and then request an appo
 We are aiming to have a polished prototype ready for SET Project Day which will be taking place in mid April.
 ## Where can I use this?
 Our current plan is to make this a fully responsive web application so the user can use it however they prefer.
--Mobile (Through the Web View component of a native application)
--Mobile Browser
--Desktop Browser
+- Mobile (Through the Web View component of a native application)
+- Mobile Browser
+- Desktop Browser
 ## Who can use this?
 We are targeting anyone who is a makeup enthusiast to be a client on our application. To become an artist you will have to have some credentials that you are a professional artist.
