@@ -69,3 +69,5 @@ We would like to have the ability to place product ads throughout our applicatio
 Artists would have the ability to review specific products and other users would be able to be linked to the products page on an external site to buy it.
 ### Social Media Features
 We would like to have Clients and Artists be able to follow Artists and have a feed of new portfolio pictures and possible some status updates or mini blogs.
+### Payment Processing
+We would like to process the payments through our app. Clients would pay us for the makeovers and then we would relay that money to the Artists.
