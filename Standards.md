@@ -95,4 +95,5 @@ Local Variable names should use camelCase.
 
 ### Constant Variable Names
 **Example:** `CONSTANT_VARIABLE`
+
 Constant Variable names should use all caps SNAKE_CASE.
