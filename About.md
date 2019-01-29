@@ -61,3 +61,11 @@ A [Future Appointment](#future-appointments) will be your standard scheduled mak
 [ASAP Makeovers](#asap-makeovers) and [Future Appointments](#future-appointments) will be carried out in person so they will be priced a little different than instant consultations. [Artists](#artists) will be able to specify which tiers of [Instant Consultation](#instant-consultations) they off for each type of [Makeover](#makeovers) and the price (if there is one). [Artists](#artists) are required to offer at least one tier of [Instant Consultation](#instant-consultations) for each [Makeover Type](#makeovers). For example, an [Artist](#artists) might offer a 10 minute and 20 minute consultation for Formal makeup but only offer a 30 minute consultation for Bridal.
 
 Artists will set the base price for the Makeover Type and have the option to add add-ons to each Makeup Type. A good example for the use of add-ons would be a Bridal appointment. The [Artist](#artists) can specify they will offer a free trial that's included in every purchase, fake eyelashes for $5 more, and additional brides maids for $50 each. These add-ons will be optional unless free so they don't interfere with the base price being displayed in search results.
+
+## Stretch Goals
+### Product Ads
+We would like to have the ability to place product ads throughout our application. These ads would be specific makeup products and would try to be useful to the people viewing them, rather than just random products.
+### Product Reviews
+Artists would have the ability to review specific products and other users would be able to be linked to the products page on an external site to buy it.
+### Social Media Features
+We would like to have Clients and Artists be able to follow Artists and have a feed of new portfolio pictures and possible some status updates or mini blogs.
