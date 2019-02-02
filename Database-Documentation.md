@@ -4,7 +4,7 @@
     - [Table/View Documentation](https://github.com/xHergz/TheMakeupApp/wiki/Database-Documentation#tableview-documentation)
     - [Data/Test Data Documentation](https://github.com/xHergz/TheMakeupApp/wiki/Database-Documentation#datatest-data-documentation)
 2. [Data](https://github.com/xHergz/TheMakeupApp/wiki/Database-Documentation#data)
-    - [System_Configuration Data]()
+    - [System_Configuration Data](#system_configuration-data)
 3. [Functions](https://github.com/xHergz/TheMakeupApp/wiki/Database-Documentation#functions)
     - [DoesSessionOwnUser](#doessessionownuser)
     - [IsUserDisplayNameAvailable]()
