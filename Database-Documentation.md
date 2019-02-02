@@ -38,9 +38,9 @@ returnValue|INT
 ```
 ## Table/View Name
 ##### Schema:
-Column|Type|Null|Primary Key|Foreign Key
-------|----|----|-----------|-----------
-Table_Id|INT|No|Yes|No
+Column|Type|Null|Primary Key|Foreign Key|Unique
+------|----|----|-----------|-----------|------
+Table_Id|INT|No|Yes|No|No
 ```
 ## Data/Test Data Documentation
 ```
