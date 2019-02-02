@@ -40,12 +40,133 @@ Hello|Some|Test|Data
 ```
 # Data
 Static Data to be included in a fresh deployment of the database.
+## System_Configuration Data
+##### Data:
+Config_Key|Config_Value
+----------|------------
+DefaultDaysUntilSessionExpires|1
 # Functions
 Functions of the database.
+## DoesSessionOwnUser
+##### Parameters:
+Name|Type|Required
+----|----|--------
+_sessionKey|VARCHAR(256)|yes
+_userId|INT|yes
+##### Returns:
+Name|Type
+----|----
+returnValue|BOOLEAN
+## IsUserDisplayNameAvailable
+##### Parameters:
+Name|Type|Required
+----|----|--------
+_displayName|VARCHAR(50)|yes
+##### Returns:
+Name|Type
+----|----
+returnValue|BOOLEAN
+## IsUserEmailAvailable
+##### Parameters:
+Name|Type|Required
+----|----|--------
+_email|VARCHAR(256)|yes
+##### Returns:
+Name|Type
+----|----
+returnValue|BOOLEAN
 # Stored Procedures
 Stored Procedures of the database.
+## CreateSession
+##### Parameters:
+Direction|Name|Type|Required
+---------|----|----|--------
+IN|_userId|INT|yes
+IN|_ipAddress|VARCHAR(45)|yes
+##### Returns:
+Name|Type
+----|----
+Result|SMALLINT
+New_Session_Key|VARCHAR(256)
+## CreateUser
+##### Parameters:
+Direction|Name|Type|Required
+---------|----|----|--------
+IN|_email|VARCHAR(256)|yes
+IN|_passwordHash|VARCHAR(256)|yes
+IN|_displayName|VARCHAR(50)|yes
+IN|_firstName|VARCHAR(100)|yes
+IN|_lastName|VARCHAR(100)|yes
+##### Returns:
+Name|Type
+----|----
+Result|SMALLINT
+New_User_Id|INT
+## DeactivateSession
+##### Parameters:
+Direction|Name|Type|Required
+---------|----|----|--------
+IN|_sessionKey|VARCHAR(256)|yes
+##### Returns:
+Name|Type
+----|----
+Result|SMALLINT
+## DeactivateUser
+##### Parameters:
+Direction|Name|Type|Required
+---------|----|----|--------
+IN|_sessionKey|VARCHAR(256)|yes
+IN|_userId|VARCHAR(256)|yes
+##### Returns:
+Name|Type
+----|----
+Result|SMALLINT
+## CreateUser
+##### Parameters:
+Direction|Name|Type|Required
+---------|----|----|--------
+IN|_sessionKey|VARCHAR(256)|yes
+IN|_userId|INT|yes
+IN|_email|VARCHAR(256)|yes
+IN|_passwordHash|VARCHAR(256)|yes
+IN|_displayName|VARCHAR(50)|yes
+IN|_firstName|VARCHAR(100)|yes
+IN|_lastName|VARCHAR(100)|yes
+##### Returns:
+Name|Type
+----|----
+Result|SMALLINT
 # Tables
 Tables of the database.
+## Session
+##### Schema:
+Column|Type|Null|Primary Key|Foreign Key|Unique
+------|----|----|-----------|-----------|------
+Session_Id|INT|No|Yes|No|No
+User_Id|INT|No|No|Yes (User -> User_Id)|No
+Session_Key|VARCHAR(256)|No|No|No|Yes
+Created|DATETIME|No|No|No|No
+Expires|DATETIME|Yes|No|No|No
+Ip_Address|VARCHAR(45)|No|No|No|No
+Active|BOOLEAN|No|No|No|No
+## System_Configuration
+##### Schema:
+Column|Type|Null|Primary Key|Foreign Key|Unique
+------|----|----|-----------|-----------|------
+System_Configuration_Id|INT|No|Yes|No|No
+Config_Key|VARCHAR(100)|No|No|No|Yes
+Config_Value|VARCHAR(50)|No|No|No|No
+## User
+##### Schema:
+Column|Type|Null|Primary Key|Foreign Key|Unique
+------|----|----|-----------|-----------|------
+User_Id|INT|No|Yes|No|No
+Email|VARCHAR(256)|No|No|No|Yes
+Password_Hash|VARCHAR(256)|No|No|No|No
+Display_Name|VARCHAR(50)|No|No|No|Yes
+First_Name|VARCHAR(100)|No|No|No|No
+Last_Name|VARCHAR(100)|No|No|No|No
+Active|BOOLEAN|No|No|No|No
 # Test Data
 Test data that can be added to the database to run testing.
 # Views
