@@ -50,7 +50,7 @@
     - Run it from an administrator level command line (Not just right click, run as admin on the bat)
 11. Edit the configs
     - `C:\Program Files\HerWal\TheMakeupApp\Config`
-12. Visit [themakeupapp.localhost](themakeupapp.localhost) to make sure its working
+12. Visit [themakeupapp.localhost](http://themakeupapp.localhost) to make sure its working
     - Try to sign up successfully
 
 # Test VM Set Up
