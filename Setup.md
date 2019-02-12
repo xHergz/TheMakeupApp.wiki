@@ -1,4 +1,4 @@
-# Local Development Set Up
+# Local Development Setup
 1. Clone the [GitHub Repo](https://github.com/xHergz/TheMakeupApp)
     - Check out the Development Branch
 2. Download [XAMPP with PHP 7.2](https://www.apachefriends.org/xampp-files/7.2.14/xampp-win32-7.2.14-0-VC15-installer.exe)
@@ -33,21 +33,25 @@
     - `C:\Windows\System32\drivers\etc\hosts`
     - Add a line `127.0.0.1 themakeupapp.localhost` to the bottom
     - This just allows you to use that url instead of localhost or your IP locally
-4. Run Apache
+6. Deploy website
+    - Run `../TheMakeupApp/Website/DeployWebsiteLocally.bat`
+7. Run Apache
     - Open the XAMPP Control Panel
       - `C:\xampp\xampp-control.exe`
     - Start Apache
       - There might be conflicts with IIS so you might have to stop it
-5. Open MySQL Work Bench as 'root' and add the themakeupapp user
+8. Open MySQL Work Bench as 'root' and add the themakeupapp user
     - `CREATE USER 'themakeupapp'@'%' IDENTIFIED WITH mysql_native_password BY 'Password1!';`
     - `GRANT ALL PRIVILEGES ON *.* TO 'themakeupapp'@'%' WITH GRANT OPTION;`
-6. Deploy the Database
+9. Deploy the Database
     - `../TheMakeupApp/Database/DeployDatabase.bat`
-7. Run the script to deploy the config files
+10. Run the script to deploy the config files
     - `../TheMakeupApp/Config/DeployConfigsLocally.bat`
     - Run it from an administrator level command line (Not just right click, run as admin on the bat)
-8. Edit the configs
+11. Edit the configs
     - `C:\Program Files\HerWal\TheMakeupApp\Config`
+12. Visit [themakeupapp.localhost](themakeupapp.localhost) to make sure its working
+    - Try to sign up successfully
 
 # Test VM Set Up
 
