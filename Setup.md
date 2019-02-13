@@ -45,8 +45,7 @@
     - `GRANT ALL PRIVILEGES ON *.* TO 'themakeupapp'@'%' WITH GRANT OPTION;`
 9. Deploy the Database
     - Edit `../TheMakeupApp/Database/TheMakeupApp.cnf` with the database password
-    - We don't want to add the password to the repo so run this command in git bash `git update-index --assume-unchanged TheMakeupApp.cnf`
-      - To undo this in the future just run `git update-index --no-assume-unchanged TheMakeupApp.cnf`
+    - We don't want to add the password to the repo so try not to include it in your commits. I tried to find a way to "ignore" it but there doesn't seem to be a good way. To keep changes across changing branches stash the .cnf file.
     - Run `../TheMakeupApp/Database/DeployDatabase.bat`
 10. Run the script to deploy the config files
     - `../TheMakeupApp/Config/DeployConfigsLocally.bat`
