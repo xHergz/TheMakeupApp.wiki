@@ -44,7 +44,10 @@
     - `CREATE USER 'themakeupapp'@'%' IDENTIFIED WITH mysql_native_password BY 'Password1!';`
     - `GRANT ALL PRIVILEGES ON *.* TO 'themakeupapp'@'%' WITH GRANT OPTION;`
 9. Deploy the Database
-    - `../TheMakeupApp/Database/DeployDatabase.bat`
+    - Edit `../TheMakeupApp/Database/TheMakeupApp.cnf` with the database password
+    - We don't want to add the password to the repo so run this command in git bash `git update-index --assume-unchanged TheMakeupApp.cnf`
+      - To undo this in the future just run `git update-index --no-assume-unchanged TheMakeupApp.cnf`
+    - Run `../TheMakeupApp/Database/DeployDatabase.bat`
 10. Run the script to deploy the config files
     - `../TheMakeupApp/Config/DeployConfigsLocally.bat`
     - Run it from an administrator level command line (Not just right click, run as admin on the bat)
