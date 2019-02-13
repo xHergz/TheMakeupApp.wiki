@@ -28,7 +28,7 @@
 	</Directory>
 </VirtualHost>
 ```
-5. Add url to local hosts file (Optional. This makes development a little easier with multiple sites)
+5. Add url to local hosts file (This makes development a little easier with multiple sites)
     - Edit hosts file
     - `C:\Windows\System32\drivers\etc\hosts`
     - Add a line `127.0.0.1 themakeupapp.localhost` to the bottom
