@@ -13,6 +13,7 @@ Error Code|Description
 0101|Session Key Doesn't Exist
 0102|Session Key is Not Active
 0103|Session Key Expired
+0104|User is Not Active
 1001|Email Not Available
 1002|Display Name Not Available
 1003|Email Does Not Exist
