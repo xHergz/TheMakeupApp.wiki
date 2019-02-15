@@ -18,3 +18,6 @@ Error Code|Description
 1002|Display Name Not Available
 1003|Email Does Not Exist
 1011|User Doesn't Belong to Session
+1021|Requester Session Key is Invalid
+1022|Queried Session Key is Invalid
+1023|Session Key is Not Authorized to Query Session Info
