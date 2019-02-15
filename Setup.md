@@ -32,7 +32,12 @@
 6. Add url to local hosts file (This makes development a little easier with multiple sites)
     - Edit hosts file
     - `C:\Windows\System32\drivers\etc\hosts`
-    - Add a line `127.0.0.1 themakeupapp.localhost` to the bottom
+    - Add these lines to the bottom:
+```
+127.0.0.1 themakeupapp.localhost
+127.0.0.1 www.themakeupapp.localhost
+127.0.0.1 api.themakeupapp.localhost
+```
     - This just allows you to use that url instead of localhost or your IP locally
 7. Deploy website
     - Run the command `npm install` in the `../TheMakeupApp/Website/` folder
