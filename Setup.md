@@ -14,7 +14,8 @@
       - Windows Service - Default
     - Configure MySQL Router (Leave Defaults)
     - Configure Samples and Examples (Enter root password)
-4. Add Virtual Host to Apache config
+4. Download [Node.js](https://nodejs.org/en/download/current/)
+5. Add Virtual Host to Apache config
     - `C:\xampp\apache\conf\httpd.conf`
     - Add this to the bottom:
 ```
@@ -28,31 +29,32 @@
 	</Directory>
 </VirtualHost>
 ```
-5. Add url to local hosts file (This makes development a little easier with multiple sites)
+6. Add url to local hosts file (This makes development a little easier with multiple sites)
     - Edit hosts file
     - `C:\Windows\System32\drivers\etc\hosts`
     - Add a line `127.0.0.1 themakeupapp.localhost` to the bottom
     - This just allows you to use that url instead of localhost or your IP locally
-6. Deploy website
+7. Deploy website
+    - Run the command `npm install` in the `../TheMakeupApp/Website/` folder
     - Run `../TheMakeupApp/Website/DeployWebsiteLocally.bat`
-7. Run Apache
+8. Run Apache
     - Open the XAMPP Control Panel
       - `C:\xampp\xampp-control.exe`
     - Start Apache
       - There might be conflicts with IIS so you might have to stop it
-8. Open MySQL Work Bench as 'root' and add the themakeupapp user
+9. Open MySQL Work Bench as 'root' and add the themakeupapp user
     - `CREATE USER 'themakeupapp'@'%' IDENTIFIED WITH mysql_native_password BY 'Password1!';`
     - `GRANT ALL PRIVILEGES ON *.* TO 'themakeupapp'@'%' WITH GRANT OPTION;`
-9. Deploy the Database
+10. Deploy the Database
     - Edit `../TheMakeupApp/Database/TheMakeupApp.cnf` with the database password
     - We don't want to add the password to the repo so try not to include it in your commits. I tried to find a way to "ignore" it but there doesn't seem to be a good way. To keep changes across changing branches stash the .cnf file.
     - Run `../TheMakeupApp/Database/DeployDatabase.bat`
-10. Run the script to deploy the config files
+11. Run the script to deploy the config files
     - `../TheMakeupApp/Config/DeployConfigsLocally.bat`
     - Run it from an administrator level command line (Not just right click, run as admin on the bat)
-11. Edit the configs
+12. Edit the configs
     - `C:\Program Files\HerWal\TheMakeupApp\Config`
-12. Visit [themakeupapp.localhost](http://themakeupapp.localhost) to make sure its working
+13. Visit [themakeupapp.localhost](http://themakeupapp.localhost) to make sure its working
     - Try to sign up successfully
 
 # Test VM Set Up
