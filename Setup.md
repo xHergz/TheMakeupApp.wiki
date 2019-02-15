@@ -29,7 +29,7 @@
 	</Directory>
 </VirtualHost>
 ```
-6. Add url to local hosts file (This makes development a little easier with multiple sites)
+6. Add url to local hosts file (This makes development a little easier with multiple sites, this just allows you to use that url instead of localhost or your IP locally)
     - Edit hosts file
     - `C:\Windows\System32\drivers\etc\hosts`
     - Add these lines to the bottom:
@@ -38,7 +38,6 @@
 127.0.0.1 www.themakeupapp.localhost
 127.0.0.1 api.themakeupapp.localhost
 ```
-    - This just allows you to use that url instead of localhost or your IP locally
 7. Deploy website
     - Run the command `npm install` in the `../TheMakeupApp/Website/` folder
     - Run `../TheMakeupApp/Website/DeployWebsiteLocally.bat`
