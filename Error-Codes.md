@@ -17,7 +17,8 @@ Error Code|Description
 1001|Email Not Available
 1002|Display Name Not Available
 1003|Email Does Not Exist
-1004|User Id Does Not Exist
+1004|Display Name Does Not Exist
+1005|User Id Does Not Exist
 1011|User Doesn't Belong to Session
 1021|Requester Session Key is Invalid
 1022|Queried Session Key is Invalid
