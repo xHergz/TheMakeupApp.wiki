@@ -23,3 +23,19 @@ Error Code|Description
 1021|Requester Session Key is Invalid
 1022|Queried Session Key is Invalid
 1023|Session Key is Not Authorized to Query Session Info
+1031|Client Profile Already Exists
+1032|Eye Colour Id Does Not Exist
+1033|Hair Colour Id Does Not Exist
+1034|Skin Tone Id Does Not Exist
+1035|Client Profile Does Not Exist
+1036|Allergy Sensitivity Does Not Exist
+1037|Client Allergy Sensitivity Already Exists
+1038|Headshot Type Does Not Exist
+1039|Client Headshot Already Exists
+1040|Product Preference Does Not Exist
+1041|Client Product Preference Already Exists
+1042|Artist Portfolio Does Not Exist
+1043|Client Review Does Not Exist
+1044|Client Allergy Sensitivity Does Not Exist
+1045|Client Headshot Does Not Exist
+1046|Client Product Preference Does Not Exist
