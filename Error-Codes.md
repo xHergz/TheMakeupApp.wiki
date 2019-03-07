@@ -21,7 +21,7 @@ Error Code|Description
 1005|User Id Does Not Exist
 1011|User Doesn't Belong to Session
 1012|Client Doesn't Belong to Session
-1013|Session is Not Artist
+1013|User is Not Artist
 1021|Requester Session Key is Invalid
 1022|Queried Session Key is Invalid
 1023|Session Key is Not Authorized to Query Session Info
