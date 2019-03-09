@@ -41,3 +41,7 @@ Error Code|Description
 1044|Client Allergy Sensitivity Does Not Exist
 1045|Client Headshot Does Not Exist
 1046|Client Product Preference Does Not Exist
+1050|Sanitization Quiz Question Id Does Not Exist
+1051|Sanitization Quiz Answer Id Does Not Exist
+1052|Sanitization Quiz Answer Does Not Belong to Question
+1060|Artist Application Id Does Not Exist
