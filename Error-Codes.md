@@ -45,3 +45,17 @@ Error Code|Description
 1051|Sanitization Quiz Answer Id Does Not Exist
 1052|Sanitization Quiz Answer Does Not Belong to Question
 1060|Artist Application Id Does Not Exist
+1070|Artist Portfolio Id Does Not Exist
+1071|Artist Portfolio Already Exists
+1080|Makeover Type Id Does Not Exist
+1090|Artist Portfolio Picture Id Does Not Exist
+2000|Artist Qualification Id Does Not Exist
+2010|Artist Makeover Offered Id Does Not Exist
+2011|Artist Makeover Offered Already Exists
+2020|Service Type Id Does Not Exist
+2030|Artist Service Id Does Not Exist
+2031|Artist Service Already Exists
+2040|Artist Service Addon Id Does Not Exist
+2050|Consultation Type Id Does Not Exist
+2060|Artist Service Consultation Id Does Not Exist
+2061|Artist Service Consultation Already Exists
