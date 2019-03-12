@@ -57,15 +57,22 @@ Error Code|Description
 1060|Artist Application Id Does Not Exist
 1070|Artist Portfolio Id Does Not Exist
 1071|Artist Portfolio Already Exists
+1072|Artist Portfolio Does Not Belong to Session
 1080|Makeover Type Id Does Not Exist
 1090|Artist Portfolio Picture Id Does Not Exist
+1091|Artist Portfolio Picture Does Not Belong to Session
 2000|Artist Qualification Id Does Not Exist
+2001|Artist Qualification Does Not Belong to Session
 2010|Artist Makeover Offered Id Does Not Exist
 2011|Artist Makeover Offered Already Exists
+2012|Artist Makeover Offered Does Not Belong to Session
 2020|Service Type Id Does Not Exist
 2030|Artist Service Id Does Not Exist
 2031|Artist Service Already Exists
+2032|Artist Service Does Not Belong to Session
 2040|Artist Service Addon Id Does Not Exist
+2041|Artist Service Addon Does Not Belong to Session
 2050|Consultation Type Id Does Not Exist
 2060|Artist Service Consultation Id Does Not Exist
 2061|Artist Service Consultation Already Exists
+2062|Artist Service Consultation Does Not Belong to Session
