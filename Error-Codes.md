@@ -10,6 +10,14 @@ Error Code|Description
 0014|Display Name Invalid
 0015|First Name Invalid
 0016|Last Name Invalid
+0021|No Session Key
+0022|Invalid Session Key
+0031|Biography Invalid
+0032|Eye Colour Id Invalid
+0033|Hair Colour Id Invalid
+0034|Skin Tone Id Invalid
+0035|Rating Invalid
+0036|Review Invalid
 0101|Session Key Doesn't Exist
 0102|Session Key is Not Active
 0103|Session Key Expired
@@ -22,6 +30,8 @@ Error Code|Description
 1011|User Doesn't Belong to Session
 1012|Client Doesn't Belong to Session
 1013|User is Not Artist
+1014|Client Headshot Does Not Belong to Session
+1015|Client Review Does Not Belong to Session
 1021|Requester Session Key is Invalid
 1022|Queried Session Key is Invalid
 1023|Session Key is Not Authorized to Query Session Info
