@@ -76,3 +76,4 @@ Error Code|Description
 2060|Artist Service Consultation Id Does Not Exist
 2061|Artist Service Consultation Already Exists
 2062|Artist Service Consultation Does Not Belong to Session
+2070|Makeover Appointment Id Does Not Exist
