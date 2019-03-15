@@ -35,6 +35,7 @@ Error Code|Description
 1021|Requester Session Key is Invalid
 1022|Queried Session Key is Invalid
 1023|Session Key is Not Authorized to Query Session Info
+1024|Session Key is Not Authorized for Makeover Appointment
 1031|Client Profile Already Exists
 1032|Eye Colour Id Does Not Exist
 1033|Hair Colour Id Does Not Exist
